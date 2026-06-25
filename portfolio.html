@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Browse Editkaro.in portfolio — Short Form, Long Form, Gaming, Football, eCommerce, Documentary, Color Grading, Anime, and Ads.">
+    <meta name="keywords" content="video portfolio, gaming edits, football edits, anime AMV, ecommerce ads, color grading">
+    <meta name="robots" content="index, follow">
+    <meta property="og:title" content="Portfolio — Editkaro.in">
+    <meta property="og:description" content="Explore our categorized video editing work across 9 specializations.">
+    <link rel="canonical" href="https://editkaro.in/portfolio.html">
+    <title>Portfolio — Editkaro.in</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <div id="preloader">
+        <div class="loader"></div>
+        <span class="loader-text">EDITKARO</span>
+    </div>
+
+    <nav class="navbar" aria-label="Main navigation">
+        <div class="nav-container">
+            <a href="index.html" class="logo">Editkaro.in</a>
+            <button class="menu-toggle" aria-label="Toggle menu"><span></span><span></span><span></span></button>
+            <div class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="portfolio.html">Portfolio</a>
+                <a href="about.html">About Us</a>
+                <a href="contact.html">Contact</a>
+                <a href="contact.html" class="nav-cta">Get Started</a>
+            </div>
+        </div>
+    </nav>
+
+    <header class="page-hero reveal">
+        <h1>Our Portfolio</h1>
+        <p>Explore our video editing work across 9 specialized categories</p>
+    </header>
+
+    <section class="portfolio-section" aria-labelledby="portfolio-title">
+        <div class="container">
+            <h2 id="portfolio-title" class="visually-hidden">Video categories</h2>
+            <div class="filter-buttons" role="tablist" aria-label="Filter videos by category">
+                <button class="filter-btn active" data-filter="all" role="tab">All</button>
+                <button class="filter-btn" data-filter="short-form" role="tab">Short Form</button>
+                <button class="filter-btn" data-filter="long-form" role="tab">Long Form</button>
+                <button class="filter-btn" data-filter="gaming" role="tab">Gaming Videos</button>
+                <button class="filter-btn" data-filter="football" role="tab">Football Edits</button>
+                <button class="filter-btn" data-filter="ecommerce" role="tab">eCommerce Ads</button>
+                <button class="filter-btn" data-filter="documentary" role="tab">Documentary Style</button>
+                <button class="filter-btn" data-filter="color-grading" role="tab">Color Grading</button>
+                <button class="filter-btn" data-filter="anime" role="tab">Anime Videos</button>
+                <button class="filter-btn" data-filter="ads" role="tab">Ads</button>
+            </div>
+            <div class="video-grid" id="videoGrid" role="list"></div>
+        </div>
+    </section>
+
+    <div id="videoModal" class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+        <div class="modal-content">
+            <button class="modal-close" aria-label="Close video">&times;</button>
+            <div class="modal-body">
+                <div class="modal-video">
+                    <iframe id="modalIframe" title="Video player" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe>
+                </div>
+                <div class="modal-info">
+                    <h3 id="modalTitle"></h3>
+                    <p id="modalDescription"></p>
+                    <p><strong>Category:</strong> <span id="modalCategory"></span></p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="index.html" class="logo">Editkaro.in</a>
+                    <p>Premium video editing and social media marketing agency.</p>
+                </div>
+                <div>
+                    <h4>Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="portfolio.html">Portfolio</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>Categories</h4>
+                    <ul class="footer-links">
+                        <li><a href="portfolio.html">Short Form</a></li>
+                        <li><a href="portfolio.html">Gaming</a></li>
+                        <li><a href="portfolio.html">Anime</a></li>
+                        <li><a href="portfolio.html">Ads</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>Contact</h4>
+                    <ul class="footer-links">
+                        <li><a href="mailto:harshavardhan2286@gmail.com">Email Us</a></li>
+                        <li><a href="contact.html">Get a Quote</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Editkaro.in. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script src="js/portfolio.js"></script>
+</body>
+</html>
